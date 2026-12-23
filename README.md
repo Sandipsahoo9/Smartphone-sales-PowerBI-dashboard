@@ -186,7 +186,7 @@ Figures for UPI transactions.
 <summary><b>Average Price icon</b></summary>
 <br>
 
-<img src="assets/Average.png" alt="Average Price icon" width="120">
+<img src="used pngs/Average.png" alt="Average Price icon" width="120">
 
 </details>
 
