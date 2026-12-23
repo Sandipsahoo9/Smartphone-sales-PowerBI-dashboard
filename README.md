@@ -3,7 +3,7 @@
 
 An interactive Power BI dashboard analysing 3,835 mobile phone transactions across 19 Indian cities, from 9 October 2021 to 8 October 2024.
 
-![Dashboard overview](screenshots/01-dashboard-overview-all-data.png)
+![Dashboard overview](01-dashboard-overview-all-data.png)
 
 🎥 [Watch the interactive demo](dashboard-interactive-demo.mp4)
 
