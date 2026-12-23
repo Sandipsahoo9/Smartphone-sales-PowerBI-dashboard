@@ -116,7 +116,7 @@ October figures with the day name list open.
 
 The five brands available to filter by.
 
-![Brand slicer](screenshots/05-dashboard-brand-slicer-dropdown.png)
+![Brand slicer](05-dashboard-brand-slicer-dropdown.png)
 
 </details>
 
