@@ -162,7 +162,7 @@ Figures for UPI transactions.
 <summary><b>Total Sales icon</b></summary>
 <br>
 
-<img src="assets/Average_2.png" alt="Total Sales icon" width="120">
+<img src="used pngs/Average 2.png" alt="Total Sales icon" width="120">
 
 </details>
 
