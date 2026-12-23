@@ -43,7 +43,7 @@ An interactive Power BI dashboard analysing 3,835 mobile phone transactions acro
 
 ## Data
 
-Source file: `Mobile_Sales_Data.xlsx` (`Sheet1`, one row per transaction).
+Source file: `Mobile Sales Data.xlsx` (`Sheet1`, one row per transaction).
 
 | Column | Description |
 |---|---|
