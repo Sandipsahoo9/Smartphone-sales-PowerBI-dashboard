@@ -170,7 +170,7 @@ Figures for UPI transactions.
 <summary><b>Total Transactions icon</b></summary>
 <br>
 
-<img src="assets/Transactions.png" alt="Total Transactions icon" width="120">
+<img src="used pngs/Transactions.png" alt="Total Transactions icon" width="120">
 
 </details>
 
