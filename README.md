@@ -86,7 +86,7 @@ The full dashboard with no filters applied.
 
 Three filters combined, showing 6 transactions.
 
-![Filter: March, Galaxy A51, Debit Card](screenshots/02-dashboard-filtered-march-galaxy-a51-debit.png)
+![Filter: March, Galaxy A51, Debit Card](02-dashboard-filtered-march-galaxy-a51-debit.png)
 
 </details>
 
