@@ -126,8 +126,7 @@ The five brands available to filter by.
 
 Selecting a model bar updates the other visuals.
 
-![Cross-filter: iPhone SE](screenshots/06-dashboard-cross-filter-iphone-daily-trend.png)
-
+![Cross-filter: iPhone SE](06-dashboard-cross-filter-iphone-daily-trend.png)
 </details>
 
 <details>
