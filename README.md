@@ -178,7 +178,7 @@ Figures for UPI transactions.
 <summary><b>Total Quantity icon</b></summary>
 <br>
 
-<img src="assets/Quanity.png" alt="Total Quantity icon" width="120">
+<img src="used pngs/Quanity.png" alt="Total Quantity icon" width="120">
 
 </details>
 
