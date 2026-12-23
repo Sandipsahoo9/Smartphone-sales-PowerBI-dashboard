@@ -154,7 +154,7 @@ Figures for UPI transactions.
 <summary><b>Phone illustration (dashboard header)</b></summary>
 <br>
 
-<img src="assets/phone_png.png" alt="Phone illustration (dashboard header)" width="250">
+<img src="used pngs/phone_png.png" alt="Phone illustration (dashboard header)" width="250">
 
 </details>
 
