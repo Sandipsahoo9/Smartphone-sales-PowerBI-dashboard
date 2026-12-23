@@ -77,8 +77,7 @@ Click a title to open or close it. Click an image to view it full size.
 
 The full dashboard with no filters applied.
 
-![Overview: all data](screenshots/01-dashboard-overview-all-data.png)
-
+![Overview: all data](01-dashboard-overview-all-data.png)
 </details>
 
 <details>
