@@ -135,8 +135,7 @@ Selecting a model bar updates the other visuals.
 
 Sales behind the 5-star ratings (top 3 models scope applies to the funnel).
 
-![Cross-filter: 5-star rating](screenshots/07-dashboard-cross-filter-5-star-rating.png)
-
+![Cross-filter: 5-star rating](07-dashboard-cross-filter-5-star-rating.png).
 </details>
 
 <details>
