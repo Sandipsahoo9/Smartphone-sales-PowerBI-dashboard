@@ -96,7 +96,7 @@ Three filters combined, showing 6 transactions.
 
 Quantity sold on each day of July.
 
-![Drill-down: July daily trend](screenshots/03-dashboard-drilldown-july-daily-trend.png)
+![Drill-down: July daily trend](03-dashboard-drilldown-july-daily-trend.png)
 
 </details>
 
