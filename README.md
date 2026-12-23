@@ -106,7 +106,7 @@ Quantity sold on each day of July.
 
 October figures with the day name list open.
 
-![Filter: October with Day Name slicer](screenshots/04-dashboard-filtered-october-day-slicer.png)
+![Filter: October with Day Name slicer](04-dashboard-filtered-october-day-slicer.png)
 
 </details>
 
