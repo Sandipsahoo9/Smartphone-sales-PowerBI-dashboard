@@ -144,7 +144,7 @@ Sales behind the 5-star ratings (top 3 models scope applies to the funnel).
 
 Figures for UPI transactions.
 
-![Cross-filter: UPI payments](screenshots/08-dashboard-cross-filter-upi-payment.png)
+![Cross-filter: UPI payments](08-dashboard-cross-filter-upi-payment.png)
 
 </details>
 
